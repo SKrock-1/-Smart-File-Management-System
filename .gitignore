@@ -1,0 +1,23 @@
+# Build artifacts
+*.o
+*.obj
+*.exe
+*.out
+obj/
+build/
+bin/
+
+# Logs
+*.log
+logs/
+
+# IDE
+.vs/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
